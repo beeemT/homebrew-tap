@@ -1,8 +1,8 @@
 class GitWork < Formula
   desc "Branch-per-directory workflow wrapping git worktree"
   homepage "https://github.com/beeemT/git-work"
-  url "https://github.com/beeemT/git-work/releases/download/v0.2.12/git-work_0.2.12.tar.gz"
-  sha256 "35bbec756845f247bc1ea798eec747c6d76eff4564f1055bb73bd01c7f717238"
+  url "https://github.com/beeemT/git-work/releases/download/v0.2.13/git-work_0.2.13.tar.gz"
+  sha256 "354243f2bc200e9892051a82bebaf354f5bdcd9c3fd349550c2322d5395982b6"
   license "MIT"
 
   depends_on "erlang"
